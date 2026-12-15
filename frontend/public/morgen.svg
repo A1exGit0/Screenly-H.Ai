@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+ <circle cx="48" cy="42" r="36" fill="#ffb332"/>
+ <path fill="#123d49" stroke="white" stroke-width="4" d="M1 84 23 54 46 69 70 48 95 84Z"/>
+ <g fill="#123d49" stroke="white" stroke-width="4">
+  <circle cx="48" cy="35" r="10"/>
+  <path d="M39 79V56L20 37Q16 29 24 28L44 46H52L72 28Q81 29 76 37L57 56V79Z"/>
+ </g>
+</svg>

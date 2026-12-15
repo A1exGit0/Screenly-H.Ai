@@ -18,3 +18,11 @@ dist/
 coverage/
 .DS_Store
 .idea/
+
+# Local-only project files and generated documents
+backend/samples/
+*.sqlite3-*
+*.db-*
+*.p12
+*.pfx
+*.log

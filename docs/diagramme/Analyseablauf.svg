@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="710" viewBox="0 0 920 710" role="img" aria-labelledby="title desc">
+  <title id="title">Bewerbungsbearbeitung – geplanter Analyseablauf</title>
+  <desc id="desc">Dokumente werden geprüft und regelbasiert verarbeitet. Ein optionaler freigegebener Modellvorschlag wird ebenso wie der regelbasierte Pfad geprüft. Fehler bleiben sichtbar, Ergebnisse werden manuell überprüft.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526277"/></marker>
+    <style>
+      text {font-family:system-ui,sans-serif;fill:#15243a;}
+      .heading {font-size:26px;font-weight:700;}
+      .label {font-size:17px;font-weight:650;}
+      .note {font-size:14px;fill:#44566e;}
+      .node {fill:#eaf1fa;stroke:#7696bb;stroke-width:1.5;}
+      .link {fill:none;stroke:#526277;stroke-width:2;marker-end:url(#arrow);}
+    </style>
+  </defs>
+  <rect width="920" height="710" rx="16" fill="#fff"/>
+  <text x="24" y="36" class="heading">Bewerbungsbearbeitung · Analyseablauf</text>
+  <text x="24" y="61" class="note">Modellunabhängiger Ablauf mit nachvollziehbaren Belegen</text>
+  <rect x="195" y="84" width="400" height="48" rx="9" class="node"/>
+  <text x="395" y="114" text-anchor="middle" class="label">Dokument importieren und prüfen</text>
+  <path class="link" d="M395 132 V153"/>
+  <rect x="195" y="159" width="400" height="48" rx="9" class="node"/>
+  <text x="395" y="189" text-anchor="middle" class="label">Text und Quellstellen extrahieren</text>
+  <path class="link" d="M395 207 V228"/>
+  <rect x="195" y="234" width="400" height="48" rx="9" class="node"/>
+  <text x="395" y="264" text-anchor="middle" class="label">Regelbasierte Verarbeitung</text>
+  <path class="link" d="M395 282 V300"/>
+  <path d="M395 303 L590 350 L395 397 L200 350 Z" fill="#fff3d8" stroke="#c2a15c" stroke-width="1.5"/>
+  <text x="395" y="346" text-anchor="middle" class="label">KI erforderlich, verfügbar</text>
+  <text x="395" y="367" text-anchor="middle" class="label">und freigegeben?</text>
+  <path class="link" d="M200 350 H163 V410"/>
+  <text x="177" y="340" class="note">Ja</text>
+  <rect x="24" y="416" width="278" height="46" rx="9" fill="#eee9fb" stroke="#a18bc6"/>
+  <text x="163" y="445" text-anchor="middle" class="label">Optionaler Modellvorschlag</text>
+  <path class="link" d="M163 462 V482 H395 V496"/>
+  <path class="link" d="M395 397 V496"/>
+  <text x="408" y="438" class="note">Nein</text>
+  <rect x="195" y="502" width="400" height="48" rx="9" fill="#e8f4ec" stroke="#6d9f82" stroke-width="1.5"/>
+  <text x="395" y="532" text-anchor="middle" class="label">Belege und Zuordnungen prüfen</text>
+  <path class="link" d="M395 550 V571"/>
+  <rect x="195" y="577" width="400" height="48" rx="9" fill="#e8f4ec" stroke="#6d9f82" stroke-width="1.5"/>
+  <text x="395" y="607" text-anchor="middle" class="label">Ergebnis zur manuellen Prüfung</text>
+  <rect x="623" y="141" width="272" height="319" rx="12" fill="#fff5f1" stroke="#c99183"/>
+  <text x="643" y="173" class="label">Fehler oder Abbruch</text>
+  <text class="note" x="643" y="205">Gilt für jeden</text>
+  <text class="note" x="643" y="226">Verarbeitungsschritt:</text>
+  <text class="note" x="643" y="266">• Fehler nachvollziehbar melden</text>
+  <text class="note" x="643" y="294">• Unvollständigkeit markieren</text>
+  <text class="note" x="643" y="322">• Keine ungefragte externe KI</text>
+  <text class="note" x="643" y="350">• Kein falsches Abschlussergebnis</text>
+  <path d="M603 108 H611 V439" fill="none" stroke="#c99183" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M611 300 H623" fill="none" stroke="#c99183" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="24" y="665" class="note">Kein Modell entscheidet über Einstellung, Absage oder Rangfolge.</text>
+  <text x="24" y="688" class="note">Entwurf; die vorgesehenen Schritte sind noch nicht implementiert oder getestet.</text>
+</svg>
