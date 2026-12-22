@@ -8,6 +8,10 @@ Die Anwendung soll auch ohne externen KI-Dienst nutzbar sein. Unternehmen könne
 
 Das [lokale Bewerbungsportal](docs/Bewerbungsportal.md) ergänzt die Stellenprofilverwaltung. Nur fiktive Daten verwenden. Für PDF-Import ist der macOS-Helfer erforderlich. [Projektstatus](PROJECT_STATUS.md)
 
+## Installation und lokales Setup
+
+Für einen neuen Rechner: [SETUP.md – Schritt-für-Schritt-Anleitung](SETUP.md) mit Voraussetzungen, Installation, lokalem Owner-Konto, Start und Tests.
+
 ## In zwei Minuten ausprobieren
 
 1. Nach einem Update auf macOS mit `bash scripts/build-pdf.sh` den Helfer neu bauen. Im Ordner frontend `npm run build` ausführen und den Server aus dem Projektordner mit `bash scripts/start-local.sh` neu starten.
